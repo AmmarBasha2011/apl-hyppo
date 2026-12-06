@@ -1,0 +1,20 @@
+{
+  "name": "hyppo",
+  "package": "hyppo",
+  "version": "1.0.0",
+  "title": "مكتبة hyppo — مكتبة hyppo للغة APL للغة APL",
+  "description": "مكتبة hyppo للغة APL. كلمات عربية للغة APL تلف حزمة hyppo.",
+  "entry": "hyppo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hyppo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hyppo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hyppo"
+}
