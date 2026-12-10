@@ -3,7 +3,7 @@
  "package": "hyppo",
  "version": "1.0.0",
  "title": "مكتبة hyppo للغة APL",
- "description": "مكتبة hyppo للغة APL. كلمات عربية للغة APL تلف حزمة hyppo.",
+ "description": "اختبارات الاستقلال الإحصائي بأسماء عربية: محاكاة المتغيّرات المصاحبة.",
  "entry": "hyppo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
